@@ -26,7 +26,7 @@
     "sc-channel": "^1.2.0",
     "sc-errors": "^1.4.1",
     "sc-formatter": "^3.0.1",
-    "uuid": "3.2.1",
+    "uuid": "14.0.0",
     "ws": "5.1.1"
   },
   "browser": {
@@ -48,7 +48,7 @@
     "gulp-uglify": "^3.0.1",
     "localStorage": "^1.0.3",
     "mocha": "5.2.0",
-    "socketcluster-server": "^14.2.2",
+    "socketcluster-server": "^20.0.0",
     "uglify-js": "^3.4.8",
     "vinyl-source-stream": "^2.0.0"
   }
